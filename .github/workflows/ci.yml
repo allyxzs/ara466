@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tornar o lançador executável
+        run: chmod +x bin/ara466
+      - name: Testes
+        run: python3 -m unittest discover -s tests -v
+      - name: Demonstração
+        run: ./bin/ara466 demo
+      - name: Gráfico byte a byte
+        run: |
+          ./bin/ara466 grafico /tmp/grafico-ci.svg
+          diff assets/grafico.svg /tmp/grafico-ci.svg
