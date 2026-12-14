@@ -1,0 +1,5 @@
+*.py linguist-language=Python
+bin/ara466 linguist-language=Python
+*.md linguist-detectable=false
+*.svg linguist-detectable=false
+* text=auto eol=lf
