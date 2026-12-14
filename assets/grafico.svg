@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e9d2"/>
+<rect x="18" y="18" width="784" height="424" fill="none" stroke="#5b3a1e" stroke-width="3"/>
+<text x="48" y="66" font-family="Georgia, serif" font-size="30" fill="#2e1c0d">ARA 466 Grafia</text>
+<text x="48" y="94" font-family="Georgia, serif" font-size="16" fill="#6b4a26">Achados da demonstração por tipo — nota 14/100, 14 achados em 3 arquivos</text>
+<text x="48" y="147" font-family="monospace" font-size="14" fill="#2e1c0d">aspas-tipograficas</text>
+<rect x="250" y="132" width="430" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="688" y="147" font-family="monospace" font-size="14" fill="#2e1c0d">2</text>
+<text x="48" y="162" font-family="Georgia, serif" font-size="11" fill="#6b4a26">Aspas tipográficas em código</text>
+<text x="48" y="181" font-family="monospace" font-size="14" fill="#2e1c0d">bidi</text>
+<rect x="250" y="166" width="430" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="688" y="181" font-family="monospace" font-size="14" fill="#2e1c0d">2</text>
+<text x="48" y="196" font-family="Georgia, serif" font-size="11" fill="#6b4a26">Controle bidirecional (risco Trojan Source)</text>
+<text x="48" y="215" font-family="monospace" font-size="14" fill="#2e1c0d">bom</text>
+<rect x="250" y="200" width="215" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="473" y="215" font-family="monospace" font-size="14" fill="#2e1c0d">1</text>
+<text x="48" y="230" font-family="Georgia, serif" font-size="11" fill="#6b4a26">BOM inesperado</text>
+<text x="48" y="249" font-family="monospace" font-size="14" fill="#2e1c0d">crlf-misto</text>
+<rect x="250" y="234" width="215" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="473" y="249" font-family="monospace" font-size="14" fill="#2e1c0d">1</text>
+<text x="48" y="264" font-family="Georgia, serif" font-size="11" fill="#6b4a26">CRLF/LF misturado</text>
+<text x="48" y="283" font-family="monospace" font-size="14" fill="#2e1c0d">emoji-quebrado</text>
+<rect x="250" y="268" width="215" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="473" y="283" font-family="monospace" font-size="14" fill="#2e1c0d">1</text>
+<text x="48" y="298" font-family="Georgia, serif" font-size="11" fill="#6b4a26">Emoji quebrado (ZWJ/VS órfão)</text>
+<text x="48" y="317" font-family="monospace" font-size="14" fill="#2e1c0d">homoglifo</text>
+<rect x="250" y="302" width="215" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="473" y="317" font-family="monospace" font-size="14" fill="#2e1c0d">1</text>
+<text x="48" y="332" font-family="Georgia, serif" font-size="11" fill="#6b4a26">Homóglifo em identificador</text>
+<text x="48" y="351" font-family="monospace" font-size="14" fill="#2e1c0d">invisivel</text>
+<rect x="250" y="336" width="430" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="688" y="351" font-family="monospace" font-size="14" fill="#2e1c0d">2</text>
+<text x="48" y="366" font-family="Georgia, serif" font-size="11" fill="#6b4a26">Caractere invisível ou de controle</text>
+<text x="48" y="385" font-family="monospace" font-size="14" fill="#2e1c0d">mojibake</text>
+<rect x="250" y="370" width="215" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="473" y="385" font-family="monospace" font-size="14" fill="#2e1c0d">1</text>
+<text x="48" y="400" font-family="Georgia, serif" font-size="11" fill="#6b4a26">Mojibake (UTF-8 lido como Latin-1)</text>
+<text x="48" y="419" font-family="monospace" font-size="14" fill="#2e1c0d">nfd</text>
+<rect x="250" y="404" width="430" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="688" y="419" font-family="monospace" font-size="14" fill="#2e1c0d">2</text>
+<text x="48" y="434" font-family="Georgia, serif" font-size="11" fill="#6b4a26">Acento decomposto (NFD)</text>
+<text x="48" y="453" font-family="monospace" font-size="14" fill="#2e1c0d">tab-espaco</text>
+<rect x="250" y="438" width="215" height="18" fill="#8a5a2b" stroke="#5b3a1e"/>
+<text x="473" y="453" font-family="monospace" font-size="14" fill="#2e1c0d">1</text>
+<text x="48" y="468" font-family="Georgia, serif" font-size="11" fill="#6b4a26">Tabs e espaços inconsistentes</text>
+<text x="48" y="426" font-family="Georgia, serif" font-size="13" fill="#6b4a26">Cada caractere, no seu lugar · 127.0.0.1:4660 · 100% local</text>
+</svg>
